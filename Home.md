@@ -8,7 +8,7 @@ Al crear un personaje se le otorga un superpoder aleatorio. Algunos son hablidad
 
 ## Poderes
 
-+ Bola de fuego
++ [Bola de fuego](https://github.com/DiegoRutolo/supers-neoforge/wiki/Bola-de-fuego)
 + Superfuerza
 + Piel de acero
 
