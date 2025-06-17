@@ -6,11 +6,7 @@ Mod que añade superpoderes.
 
 Al crear un personaje se le otorga un superpoder aleatorio. Algunos son hablidades pasivas y siempre están activos, otros hacen algo al pulsar una tecla (R por defecto).
 
-## Poderes
-
-+ [Bola de fuego](https://github.com/DiegoRutolo/supers-neoforge/wiki/Bola-de-fuego)
-+ Superfuerza
-+ Piel de acero
+> [Lista de poderes](https://github.com/DiegoRutolo/supers-neoforge/wiki/Poderes). Debajo del nombre de cada poder se indica su identificador para utilizar en comandos.
 
 ## Comandos
 
